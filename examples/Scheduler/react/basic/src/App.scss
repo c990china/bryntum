@@ -10,15 +10,3 @@
 
 /* Bryntum shared demo styling, not needed in your app */
 @use "@bryntum/demo-resources/scss/example.scss";
-
-.selected-event {
-    margin-inline-end : 1em;
-
-    label {
-        opacity : 0.7;
-    }
-
-    span {
-        font-weight : 400;
-    }
-}

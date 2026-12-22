@@ -1,10 +1,10 @@
-/**
- * A simple pass-thru error handler
- */
-import { ErrorHandler } from '@angular/core';
+import { type ErrorHandler, Injectable } from '@angular/core';
 
+// A simple pass-thru error handler
+
+@Injectable()
 export class AppErrorHandler implements ErrorHandler {
-    handleError(error: any): void {
+    handleError(error : unknown) : void {
         throw error;
     }
 }

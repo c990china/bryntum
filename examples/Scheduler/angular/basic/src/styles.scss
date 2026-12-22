@@ -1,12 +1,7 @@
-/**
- * Global styles for the Bryntum Scheduler Angular application
- */
- body {
-    font-family : Roboto, sans-serif;
-    font-size   : 14px;
-    height      : 100%;
-    padding     : 0;
-    margin      : 0;
+body {
+    height  : 100vh;
+    padding : 0;
+    margin  : 0;
 }
 
 app-root {

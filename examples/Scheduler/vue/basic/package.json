@@ -1,44 +1,45 @@
 {
   "name": "basic",
   "description": "Basic setup (Vue + Vite)",
-  "version": "8.0.4",
+  "version": "8.0.5",
   "author": {
     "name": "Bryntum",
     "url": "https://bryntum.com",
     "email": "info@bryntum.com"
   },
   "license": "MIT",
+  "homepage": "./",
   "scripts": {
     "dev": "vite",
     "build": "run-p type-check \"build-only {@}\" --",
     "preview": "vite preview",
     "build-only": "vite build",
     "type-check": "vue-tsc --build --force",
-    "postinstall": "postinstall",
-    "start": "vite"
+    "start": "vite",
+    "postinstall": "postinstall"
   },
   "postinstall": {
     "node_modules/@bryntum/demo-resources/images/favicon.png": "copy public/favicon.png",
-    "node_modules/@bryntum/demo-resources/images/transparent-users": "copy public/users",
-    "node_modules/@bryntum/core-community/fontawesome/**": "copy public/themes/fontawesome/",
-    "node_modules/@bryntum/scheduler-community/*.css*": "copy public/themes/"
+    "node_modules/@bryntum/demo-resources/images/transparent-users/*": "copy public/users/",
+    "node_modules/@bryntum/scheduler-community/*.css*": "copy public/themes/",
+    "node_modules/@bryntum/core-community/fontawesome/**": "copy public/themes/fontawesome/"
   },
   "dependencies": {
-    "@bryntum/demo-resources": "8.0.4",
-    "@bryntum/scheduler-vue-community": "8.0.4",
-    "vue": "3.4.30"
+    "@bryntum/demo-resources": "8.0.5",
+    "@bryntum/scheduler-vue-community": "8.0.5",
+    "vue": "3.5.46"
   },
   "devDependencies": {
-    "@tsconfig/node20": "20.1.4",
-    "@types/node": "22.15.18",
-    "@vitejs/plugin-vue": "6.0.8",
-    "@vue/tsconfig": "0.5.1",
-    "npm-run-all2": "6.2.0",
+    "@tsconfig/node20": "20.1.11",
+    "@types/node": "26.6.11",
+    "@vitejs/plugin-vue": "6.0.11",
+    "@vue/tsconfig": "0.9.1",
+    "npm-run-all2": "9.1.0",
     "postinstall": "0.7.4",
-    "sass": "1.78.0",
+    "sass": "1.108.2",
     "typescript": "6.0.3",
-    "vite": "8.1.4",
-    "vue-tsc": "3.3.7"
+    "vite": "8.4.0",
+    "vue-tsc": "3.3.14"
   },
   "engines": {
     "node": ">=20.0.0"

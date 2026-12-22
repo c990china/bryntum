@@ -1,15 +1,13 @@
 <script setup lang="ts">
 import { BryntumDemoHeader } from '@bryntum/core-vue-community';
 import { BryntumScheduler } from '@bryntum/scheduler-vue-community';
-import { schedulerProps } from './AppConfig';
+import { schedulerProps } from './DemoConfig';
 </script>
 
 <template>
-    <!-- Bryntum-demo-header is used for Bryntum example only. Not required for application -->
+    <!-- BryntumDemoHeader component is used for Bryntum example styling only and can be removed -->
     <bryntum-demo-header />
-    <bryntum-scheduler
-        v-bind="schedulerProps"
-    />
+    <bryntum-scheduler v-bind="schedulerProps" />
 </template>
 
 <style lang="scss">

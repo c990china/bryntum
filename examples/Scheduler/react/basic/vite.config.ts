@@ -7,7 +7,7 @@ export default defineConfig({
     optimizeDeps : {
         include : []
     },
-    base  : './',
+    base  : '',
     build : {
         // Suppress warning for chunk size
         chunkSizeWarningLimit : 10000,
